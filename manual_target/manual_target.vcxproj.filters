@@ -23,6 +23,5 @@
     <None Include="manual_target_fuc.def">
       <Filter>소스 파일</Filter>
     </None>
-    <None Include=".gitignore" />
   </ItemGroup>
 </Project>
